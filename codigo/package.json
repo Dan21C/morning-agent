@@ -1,0 +1,9 @@
+{
+  "name": "resumen-matutino",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Resumen matutino con TTS ElevenLabs",
+  "scripts": {
+    "tts": "node tts-morning.js"
+  }
+}
