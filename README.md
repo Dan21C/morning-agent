@@ -1,6 +1,23 @@
 # morning-agent-matutino
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)](https://python.org)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Powered by Claude](https://img.shields.io/badge/Powered%20by-Claude%20Cowork-orange)](https://claude.ai)
+[![TTS](https://img.shields.io/badge/TTS-ElevenLabs-black)](https://elevenlabs.io)
+
 [🇨🇴 Español](#español) · [🇺🇸 English](#english)
+
+---
+
+<!-- SCREENSHOT
+     Agrega aquí una captura del panel en Edge una vez que corra por primera vez.
+     Sugerencia: toma la captura mañana a las 8:10 AM cuando abra automáticamente,
+     súbela a la carpeta del repo (ej. assets/preview.png) y reemplaza este bloque por:
+
+     ![Morning Agent preview](assets/preview.png)
+-->
 
 ---
 

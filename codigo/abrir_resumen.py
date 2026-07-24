@@ -1,8 +1,13 @@
 """
 abrir_resumen.py
-Abre el resumen matutino del día en Microsoft Edge como ventana delgada
-posicionada al lado derecho de la pantalla (modo app, sin tabs ni barra de URL).
-Busca el archivo con la fecha de hoy: resumen-matutino-YYYY-MM-DD.html
+
+ES: Abre el resumen matutino del día en Microsoft Edge como ventana delgada
+    posicionada al lado derecho de la pantalla (modo app, sin tabs ni barra de URL).
+    Busca el archivo con la fecha de hoy: resumen-matutino-YYYY-MM-DD.html
+
+EN: Opens today's morning brief in Microsoft Edge as a slim app-mode window
+    positioned on the right side of the screen (no tabs, no address bar).
+    Looks for the file with today's date: resumen-matutino-YYYY-MM-DD.html
 """
 
 import subprocess

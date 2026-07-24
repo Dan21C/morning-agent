@@ -1,17 +1,27 @@
 /**
  * tts-morning.js
- * Convierte el resumen matutino del día a audio MP3 usando la API de ElevenLabs.
  *
- * Sin dependencias externas — requiere únicamente Node 18+ (fetch nativo).
+ * ES: Convierte el resumen matutino del día a audio MP3 usando la API de ElevenLabs.
+ *     Sin dependencias externas — requiere únicamente Node 18+ (fetch nativo).
  *
- * Flujo:
- *   1. Calcula la fecha de hoy (YYYY-MM-DD)
- *   2. Lee ../diario/resumen-matutino-FECHA.html
- *   3. Extrae el texto de <div id="tts-content"> (narración escrita por Claude)
- *   4. Llama a ElevenLabs POST /v1/text-to-speech/{voice_id}
- *   5. Guarda el MP3 en ../diario/resumen-matutino-FECHA.mp3
+ * EN: Converts the daily morning brief to an MP3 using the ElevenLabs API.
+ *     No external dependencies — requires only Node 18+ (native fetch).
  *
- * Uso:
+ * Flow / Flujo:
+ *   1. ES: Calcula la fecha de hoy (YYYY-MM-DD)
+ *      EN: Calculates today's date (YYYY-MM-DD)
+ *   2. ES: Lee ../diario/resumen-matutino-FECHA.html
+ *      EN: Reads ../diario/resumen-matutino-DATE.html
+ *   3. ES: Extrae el texto de <div id="tts-content"> (narración escrita por Claude)
+ *      EN: Extracts text from <div id="tts-content"> (narration written by Claude)
+ *   4. ES: Recorta a MAX_CHARS para respetar el cupo mensual gratuito
+ *      EN: Trims to MAX_CHARS to stay within the free monthly quota
+ *   5. ES: Llama a ElevenLabs POST /v1/text-to-speech/{voice_id}
+ *      EN: Calls ElevenLabs POST /v1/text-to-speech/{voice_id}
+ *   6. ES: Guarda el MP3 en ../diario/resumen-matutino-FECHA.mp3
+ *      EN: Saves the MP3 to ../diario/resumen-matutino-DATE.mp3
+ *
+ * Usage / Uso:
  *   cd codigo && node tts-morning.js
  *   npm run tts
  */
